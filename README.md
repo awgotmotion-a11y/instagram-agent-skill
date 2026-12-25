@@ -1,6 +1,6 @@
 # The Instagram agent skill
 
-Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no
+Fourteen Claude skills that run an Instagram account. Free, MIT, no signup, no
 API key, nothing to connect.
 
 One of them writes your Reels off 26 hook formulas and scores the hook before
@@ -52,12 +52,13 @@ reels and say "write my voice.md from these". Every skill reads that file. It
 matters more here than on other platforms, because you have to say the words
 out loud.
 
-## The thirteen
+## The fourteen
 
 | command | what it does |
 | --- | --- |
 | `/ig-reel` | One idea into a Reel. Three hooks from [26 formulas](skills/ig-reel/hooks.json), scored, then the script, the on-screen text and a timed beat sheet. |
 | `/ig-viral` | Goes and finds what is working in your niche, ranks it by multiple over each account's own median, names the formula, writes the swipe file. |
+| `/ig-edit` | Raw talking clip to finished Reel: pauses and ums cut, 1080x1920, word-by-word captions, hook card, level sound, and a review sheet. Needs ffmpeg and a one-time model download. |
 | `/ig-caption` | The caption, linted. Shows you the 125 characters the feed actually shows before the tap. |
 | `/ig-carousel` | Swipe posts. The cover that earns the swipe, slide copy, and the 1080x1350 files. |
 | `/ig-story` | The daily story sequence, which sticker does which job, and the DM funnel that starts with them moving first. |
@@ -72,7 +73,8 @@ out loud.
 
 ## The five tools that actually run
 
-No dependencies, no network, nothing uploaded. They run on your machine, on
+`/ig-edit` is separate, see [its page](skills/ig-edit/SKILL.md). For these five:
+no dependencies, no network, nothing uploaded. They run on your machine, on
 your text.
 
 ### Hooks
